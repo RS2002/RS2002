@@ -8,6 +8,8 @@ Thanks to my lab mates from the group of [Prof. Sen Li](https://www.smartcityhku
 
 1. **Algorithmic Discrimination & Joint Order Assignment and Payment Setting (MARL):** 
 
+   **[PINN-Optimization]** [Discriminatory Labor Management for On-Demand Meal Delivery Platforms with a Mixed Fleet of AVs and Human Couriers](https://github.com/RS2002/AV-Food-Delivery)
+
    **[Heterogeneous Assignment-Net, PPO-KL-CLIP, Multi-LoRA]** [The Impacts of Data Privacy Regulations on Food-Delivery Platforms **(Transportation Research Part C / AAAI-DC 2026 / TSL 2026)**](https://github.com/RS2002/GDPR-Food-Delivery)
 
    **[Assignment-Net, PPO-DQN]** [Discriminatory Order Assignment and Payment-Setting on Food-Delivery Platforms: A Multi-Action and Multi-Agent Reinforcement Learning Framework **(Transportation Research Part E / ISTDM 2025)**](https://github.com/RS2002/Discriminatory-Food-Delivery)
@@ -20,7 +22,7 @@ Thanks to my lab mates from the group of [Prof. Sen Li](https://www.smartcityhku
 
    **[OSPO]** [One Step is Enough: Multi-Agent Reinforcement Learning based on One-Step Policy Optimization for Order Dispatch on Ride-Sharing Platforms **(NeurIPS 2026)**](https://github.com/RS2002/OSPO)
 
-   **[Scale-OSPO]** [OSPO: One-Step Policy Optimization for Real-Time Order Assignment on Ride-Sharing Platforms with Autonomous Vehicles](https://github.com/RS2002/Scale-OSPO)
+   **[Scale-OSPO]** [OSPO: One-Step Policy Optimization for Real-Time Order Assignment on Ride-Sharing Platforms with Autonomous Vehicles **(Transportation Research Part C)**](https://github.com/RS2002/Scale-OSPO)
 
    **[RideSkill]** [RideSkill: A Hierarchical Algorithm for Generalized Ride Sharing with LLM-Driven Automatic Evolution](https://github.com/RS2002/RideSkill)
 
