@@ -26,7 +26,7 @@ Thanks to my lab mates from the group of [Prof. Sen Li](https://www.smartcityhku
 
    **[RideSkill]** [RideSkill: A Hierarchical Algorithm for Generalized Ride Sharing with LLM-Driven Automatic Evolution](https://github.com/RS2002/RideSkill)
 
-   **[RideGym]** [RideGym: A Standardized Interface for Real-World Large-Scale Ride-Sharing System](https://github.com/RS2002/RideGym)
+   **[RideGym]** [RideGym: A Standardized Interface for Real-World Large-Scale Ride-Sharing System **(KDD 2027)**](https://github.com/RS2002/RideGym)
 
    **[Pre-Booked Ride-Sharing]** [Real-Time Order Assignment for Ride-Sharing Platforms with a Mixture of Pre-Booked and On-Demand Requests **(Transportation Research Part C)**](https://github.com/RS2002/Prebooked-Ride-Sharing)
 
