@@ -2,9 +2,9 @@
 
 ### I. Projects
 
-#### A. Intelligent Transportation
+#### A. Intelligent Transportation & Smart Grid
 
-Thanks to my lab mates from the group of [Prof. Sen Li](https://www.smartcityhkust.com/). The order dispatch simulators are built on the code from the previous work of [Dr. Yulong Hu](https://yulonghu2000.github.io/). [Dr. Yitong Shang](https://yitongshang2021.github.io/) provided continuous support in dataset construction.
+Thanks to my lab mates from the group of [Prof. Sen Li](https://lisen1990.github.io/smartcity-hkust/). The order dispatch and micro-grid simulators  are built on the code from the previous work of [Dr. Yulong Hu](https://yulonghu2000.github.io/). [Dr. Yitong Shang](https://yitongshang2021.github.io/) provided continuous support in dataset construction.
 
 1. **Algorithmic Discrimination & Joint Order Assignment and Payment Setting (MARL):** 
 
@@ -32,10 +32,14 @@ Thanks to my lab mates from the group of [Prof. Sen Li](https://www.smartcityhku
 
    **[Travel-Route-Recommendation]** [Prediction and Management of Tourist Coach Traffic based on Real-Time GPS Data **(HKSTS Project 2025)**](https://github.com/RS2002/Coach-Fleet-Itinerary-Planning)
 
-3. **Traffic Time Series (Federated Learning):**
+3. **Energy Cost Optimization:**
+
+   **[TAP]** [Stop Overfitting to Experts: Target-as-Punishment Reinforcement Learning for Energy-Cost and Peak-Demand Management in Industrial Microgrids](https://github.com/RS2002/TAP)
+
+4. **Traffic Time Series (Federated Learning):**
 
    **[AutoFed]** [AutoFed: Manual-Free Federated Traffic Prediction via Personalized Prompt](https://github.com/RS2002/AutoFed)
-   
+
    **[AutoFed, MS‑AGCRN]** [Personalized Federated Traffic Prediction via Prompt-Guided Global Representation and Node-Specific Adaptation](https://github.com/RS2002/AutoFed2)
 
 #### B. Wireless Sensing
