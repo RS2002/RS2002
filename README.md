@@ -1,10 +1,12 @@
-### Welcome to Longino's GitHub 👋          
+### Welcome to Longino's GitHub 👋      
+
+[TOC]
 
 ### I. Projects
 
-#### A. Intelligent Transportation & Smart Grid
+#### A. Intelligent Transportation
 
-Thanks to my lab mates from the group of [Prof. Sen Li](https://lisen1990.github.io/smartcity-hkust/). The order dispatch and micro-grid simulators  are built on the code from the previous work of [Dr. Yulong Hu](https://yulonghu2000.github.io/). [Dr. Yitong Shang](https://yitongshang2021.github.io/) provided continuous support in dataset construction.
+Thanks to my lab mates from the group of [Prof. Sen Li](https://lisen1990.github.io/smartcity-hkust/). The order dispatch simulators are built on the code from the previous work of [Dr. Yulong Hu](https://yulonghu2000.github.io/). [Dr. Yitong Shang](https://yitongshang2021.github.io/) provided continuous support in dataset construction.
 
 1. **Algorithmic Discrimination & Joint Order Assignment and Payment Setting (MARL):** 
 
@@ -32,17 +34,21 @@ Thanks to my lab mates from the group of [Prof. Sen Li](https://lisen1990.github
 
    **[Travel-Route-Recommendation]** [Prediction and Management of Tourist Coach Traffic based on Real-Time GPS Data **(HKSTS Project 2025)**](https://github.com/RS2002/Coach-Fleet-Itinerary-Planning)
 
-3. **Energy Cost Optimization:**
-
-   **[TAP]** [Stop Overfitting to Experts: Target-as-Punishment Reinforcement Learning for Energy-Cost and Peak-Demand Management in Industrial Microgrids](https://github.com/RS2002/TAP)
-
 4. **Traffic Time Series (Federated Learning):**
 
    **[AutoFed]** [AutoFed: Manual-Free Federated Traffic Prediction via Personalized Prompt](https://github.com/RS2002/AutoFed)
 
    **[AutoFed, MS‑AGCRN]** [Personalized Federated Traffic Prediction via Prompt-Guided Global Representation and Node-Specific Adaptation](https://github.com/RS2002/AutoFed2)
 
-#### B. Wireless Sensing
+#### B. Smart Grid
+
+Thanks to my lab mates from the group of [Prof. Sen Li](https://lisen1990.github.io/smartcity-hkust/). The micro-grid simulators are built on the code from the previous work of [Dr. Yulong Hu](https://yulonghu2000.github.io/). [Dr. Yitong Shang](https://yitongshang2021.github.io/) provided continuous support in prediction models.
+
+​	**[TAP]** [Target-as-Punishment Reinforcement Learning for Energy-Cost and Peak-Demand Management in Industrial Microgrids](https://github.com/RS2002/TAP)
+
+​	**[Prefix-PPO]** [Action as Prefix: Autoregressive Multi-Step Planning for Industrial Microgrid Energy Management](https://github.com/RS2002/Prefix-PPO)
+
+#### C. Wireless Sensing
 
 Thanks to my lab mates from the group of [Prof. Guangxu Zhu](https://sites.google.com/view/guangxuzhu). The real-time systems are built on the code of [‪Mr. Tingwei Chen‬‬](https://scholar.google.com/citations?user=I7WeIdgAAAAJ&hl=en), [Mr. Zhijie Cai](https://openreview.net/profile?id=~Zhijie_Cai1), and [Mr. ‪Fanyi Meng‬](https://scholar.google.com/citations?user=cCaBzvQAAAAJ&hl=en). I also learned a lot from their code for constructing deep learning models.
 
@@ -64,7 +70,7 @@ Thanks to my lab mates from the group of [Prof. Guangxu Zhu](https://sites.googl
 
    **[ESP32 Demo]** [ESP32-Realtime-System: A Realtime Wi-Fi Sensing System Demo **(SRIBD Project 2024)**](https://github.com/RS2002/ESP32-Realtime-System)
 
-#### C. Music Information Retrieval
+#### D. Music Information Retrieval
 
 1. **Music Understanding:**
 
@@ -82,7 +88,7 @@ Thanks to my lab mates from the group of [Prof. Guangxu Zhu](https://sites.googl
    
    **[SeqLight]** [Stage Light is Sequence²: Multi-Light Control via Imitation Learning **(NeurIPS 2026)**](https://github.com/RS2002/SeqLight)
 
-#### D. Deep Learning
+#### E. Deep Learning
 
 1. **RL**:
 
