@@ -1,7 +1,5 @@
 ### Welcome to Longino's GitHub 👋      
 
-[TOC]
-
 ### I. Projects
 
 #### A. Intelligent Transportation
@@ -47,6 +45,10 @@ Thanks to my lab mates from the group of [Prof. Sen Li](https://lisen1990.github
 ​	**[TAP]** [Target-as-Punishment Reinforcement Learning for Energy-Cost and Peak-Demand Management in Industrial Microgrids](https://github.com/RS2002/TAP)
 
 ​	**[Prefix-PPO]** [Action as Prefix: Autoregressive Multi-Step Planning for Industrial Microgrid Energy Management](https://github.com/RS2002/Prefix-PPO)
+
+​	**[DOES]** [Evolving Objectives Over Direct Solution Search: Energy Management for Industrial Microgrids Under Complex Topological Constraints](https://github.com/RS2002/DOES)
+
+​	**[GridSkill]** [GridSkill: An Automated Framework for Microgrid Energy Management Algorithm Adaptation](https://github.com/RS2002/GridSkill)
 
 #### C. Wireless Sensing
 
